@@ -1,0 +1,25 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-book-table
+      author: Aleksandr Rozum
+      changes:
+        - createTable:
+            tableName: book
+            columns:
+              - column:
+                  name: id
+                  type: int
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+              - column:
+                  name: title
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: author
+                  type: varchar(255)
+              - column:
+                  name: publishYear
+                  type: int
